@@ -141,3 +141,5 @@ Deploy backend to a cloud server
 # Final Note
 
 This project helped me gain a strong understanding of real-time collaborative systems and how multiple users can safely edit the same document without conflicts. It strengthened my knowledge of WebSockets, CRDTs, and real-time frontend–backend communication, and prepared me for building more advanced collaborative and distributed applications in the future.
+
+<img width="1856" height="894" alt="Image" src="https://github.com/user-attachments/assets/b025ffee-a08c-47ba-a3db-8aaf49cc00af" />
